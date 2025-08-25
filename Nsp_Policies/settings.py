@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-hsf$0u#f7clmz$r=pqe=x5v6f*@n7djf7#6yno)c)n^@k43!7f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
 
 
 # Application definition
@@ -39,6 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'base.apps.BaseConfig',
+
+    'widget_tweaks',
 ]
 
 MIDDLEWARE = [
@@ -121,6 +123,9 @@ LOGIN_URL = 'login'
 
 STATIC_ROOT = os.path.join(BASE_DIR,"static_files")
 STATIC_URL = '/static/'
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
 
 STATICFILES_DIRS = (
     os.path.join(BASE_DIR, "base"),
